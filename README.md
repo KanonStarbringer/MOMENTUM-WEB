@@ -51,16 +51,23 @@ O Momentum integra conceitos dos principais métodos de cenários da literatura 
 
 Aplicações publicadas do método estão listadas na página **📚 Referências** do próprio app.
 
-## Como citar
+## Como citar o app
 
-Modelo BibTeX (a página de Referências do app gera a citação preenchida com o título do seu estudo):
+**BibTeX**
 
 ```bibtex
-@misc{momentum2026,
-  author       = {SOBRENOME, Nome},
-  title        = {Título do estudo prospectivo},
+@misc{pires2026momentum,
+  author       = {Pires, Tullio and others},
+  title        = {App M\'etodo Momentum: aplicativo web para prospec\c{c}\~ao de cen\'arios futuros},
   year         = {2026},
-  howpublished = {App M\'etodo Momentum (Streamlit), Universidade Federal Fluminense},
-  note         = {Cen\'arios prospectivos elaborados com o M\'etodo Momentum (GOMES; COSTA, 2013)}
+  howpublished = {Streamlit},
+  organization = {Universidade Federal Fluminense},
+  note         = {Implementa o M\'etodo Momentum (GOMES; COSTA, 2013)}
 }
 ```
+
+**ABNT (NBR 6023)**
+
+> PIRES, T. et al. **App Método Momentum**: aplicativo web para prospecção de cenários futuros. Niterói: Universidade Federal Fluminense, 2026. Software (Streamlit). Implementa o Método Momentum (GOMES; COSTA, 2013).
+
+Para citar um **estudo gerado com o app**, use a página **📚 Referências** do próprio aplicativo — ela monta a citação em BibTeX e ABNT já preenchida com o título do seu estudo.
