@@ -294,9 +294,8 @@ def simular_matriz(fatores: list[str], n: int, rng=None) -> pd.DataFrame:
     mu = rng.uniform(0, 3, size=(k, k))
     amostras = rng.binomial(3, mu / 3, size=(n, k, k))
     media = np.ceil(amostras.mean(axis=0)).astype(int)
-    m = pd.DataFrame(media, index=fatores, columns=fatores)
-    np.fill_diagonal(m.values, 0)
-    return m
+    np.fill_diagonal(media, 0)  # antes do DataFrame: no pandas 3.x, .values é somente leitura
+    return pd.DataFrame(media, index=fatores, columns=fatores)
 
 
 def etapa_matriz():
